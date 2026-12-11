@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Form Validation System</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  <main class="form-container">
+    <form id="registrationForm" novalidate>
+      <h1>Create Your Account</h1>
+      <p class="subtitle">Fill in the details below to get started</p>
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="John Doe" />
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="john@example.com" />
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+234 801 234 5678" />
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Username -->
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="johndoe123" />
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="password" name="password" placeholder="Min. 8 characters" />
+          <button type="button" class="toggle-password" aria-label="Show password">👁</button>
+        </div>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" />
+          <button type="button" class="toggle-password" aria-label="Show password">👁</button>
+        </div>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="gender" value="male" /> Male
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="gender" value="female" /> Female
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="gender" value="other" /> Other
+          </label>
+        </div>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Date of Birth -->
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" />
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Terms -->
+      <div class="form-group checkbox-group">
+        <label class="checkbox-option">
+          <input type="checkbox" id="terms" name="terms" />
+          I agree to the Terms and Conditions
+        </label>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="submit-btn">Create Account</button>
+
+      <!-- Success message -->
+      <p class="success-message" id="successMessage"></p>
+    </form>
+  </main>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
