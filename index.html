@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Registration Form</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Create Your Account</h2>
+    <p class="subtitle">Fill in the details below to register</p>
+
+    <form id="registrationForm" novalidate>
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="John Doe">
+        <small class="error-message" id="nameError"></small>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="john@example.com">
+        <small class="error-message" id="emailError"></small>
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="08012345678">
+        <small class="error-message" id="phoneError"></small>
+      </div>
+
+      <!-- Username -->
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="johndoe123">
+        <small class="error-message" id="usernameError"></small>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="At least 6 characters">
+        <small class="error-message" id="passwordError"></small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Re-enter password">
+        <small class="error-message" id="confirmError"></small>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="gender" value="male"> Male
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="gender" value="female"> Female
+          </label>
+        </div>
+        <small class="error-message" id="genderError"></small>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="submit-btn">Register</button>
+
+      <!-- Success / general message -->
+      <div id="formMessage" class="form-message"></div>
+
+    </form>
+  </div>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
